@@ -1,0 +1,18 @@
+# Simulation and compilation artifacts
+*.vvp
+*.vcd
+*.fst
+*.log
+*.key
+*.history
+*.xml
+
+# Cocotb/Python cache
+__pycache__/
+.pytest_cache/
+
+# Local/IDE settings
+.vscode/
+.idea/
+*.swp
+*.bak
